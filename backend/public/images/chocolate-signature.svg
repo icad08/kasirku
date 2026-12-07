@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Chocolate Signature">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8EEE9"/>
+      <stop offset="100%" stop-color="#E8CFC3"/>
+    </linearGradient>
+    <linearGradient id="choco" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5B2C1B"/>
+      <stop offset="100%" stop-color="#34170D"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="180" rx="16" fill="url(#bg)"/>
+  <ellipse cx="120" cy="153" rx="48" ry="9" fill="#C49F8E" opacity="0.5"/>
+  <!-- Cup handle -->
+  <path d="M158 84 C180 84 180 119 154 119" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M158 84 C180 84 180 119 154 119" fill="none" stroke="#B98E79" stroke-width="3" stroke-linecap="round"/>
+  <!-- Cup -->
+  <path d="M80 68 L160 68 L151 142 C150 148 140 152 120 152 C100 152 90 148 89 142 Z" fill="url(#choco)" stroke="#472013" stroke-width="3"/>
+  <!-- Whipped cream -->
+  <path d="M82 68 Q94 42 118 46 Q144 40 158 68 Z" fill="#FFFDF9" stroke="#E4CFC4" stroke-width="2.5"/>
+  <path d="M98 52 Q118 28 138 50" fill="#FFFDF9" stroke="#E4CFC4" stroke-width="2.5"/>
+  <!-- Chocolate drizzle & square -->
+  <path d="M94 60 Q112 52 126 60 T148 58" fill="none" stroke="#4D2113" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="128" y="34" width="16" height="16" rx="2" fill="#4D2113" transform="rotate(18 136 42)"/>
+</svg>

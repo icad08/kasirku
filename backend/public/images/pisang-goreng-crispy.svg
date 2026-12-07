@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Pisang Goreng Crispy">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF8E3"/>
+      <stop offset="100%" stop-color="#F7DC94"/>
+    </linearGradient>
+    <linearGradient id="crispy" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2B134"/>
+      <stop offset="100%" stop-color="#C97316"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="180" rx="16" fill="url(#bg)"/>
+  <!-- Plate -->
+  <ellipse cx="120" cy="140" rx="76" ry="18" fill="#FFFFFF" stroke="#E0C382" stroke-width="3"/>
+  <ellipse cx="120" cy="140" rx="58" ry="11" fill="#FBF3DF"/>
+  <!-- Fried banana fan pieces -->
+  <path d="M62 124 C66 84 96 66 118 68 C126 76 114 118 92 132 C76 138 62 132 62 124 Z" fill="url(#crispy)" stroke="#9A530D" stroke-width="3"/>
+  <path d="M98 130 C106 84 134 62 158 68 C166 78 148 122 124 136 C110 142 98 138 98 130 Z" fill="url(#crispy)" stroke="#9A530D" stroke-width="3"/>
+  <path d="M132 132 C142 92 164 74 182 82 C188 94 174 128 152 138 C140 142 132 138 132 132 Z" fill="url(#crispy)" stroke="#9A530D" stroke-width="3"/>
+  <!-- Crispy crumb dots -->
+  <circle cx="90" cy="96" r="3" fill="#FFE08A"/>
+  <circle cx="102" cy="84" r="2.5" fill="#FFE08A"/>
+  <circle cx="132" cy="94" r="3" fill="#FFE08A"/>
+  <circle cx="144" cy="82" r="2.5" fill="#FFE08A"/>
+  <circle cx="160" cy="104" r="2.8" fill="#FFE08A"/>
+  <!-- Caramel drizzle -->
+  <path d="M78 106 Q114 88 166 106" fill="none" stroke="#6F320F" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+</svg>

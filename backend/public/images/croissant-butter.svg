@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Croissant Butter">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF9EB"/>
+      <stop offset="100%" stop-color="#F7E2B8"/>
+    </linearGradient>
+    <linearGradient id="pastry" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F0B04E"/>
+      <stop offset="100%" stop-color="#BE6D1E"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="180" rx="16" fill="url(#bg)"/>
+  <!-- Plate -->
+  <ellipse cx="120" cy="134" rx="76" ry="20" fill="#FFFFFF" stroke="#E0C59B" stroke-width="3"/>
+  <ellipse cx="120" cy="134" rx="58" ry="13" fill="#FAF2E4"/>
+  <!-- Croissant crescent -->
+  <path d="M58 118 C62 72 95 54 120 54 C145 54 178 72 182 118 C176 128 162 130 152 120 C145 112 135 104 120 104 C105 104 95 112 88 120 C78 130 64 128 58 118 Z" fill="url(#pastry)" stroke="#8F4D12" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Flaky layers -->
+  <path d="M96 60 C92 78 96 96 104 106" fill="none" stroke="#8F4D12" stroke-width="3" stroke-linecap="round"/>
+  <path d="M144 60 C148 78 144 96 136 106" fill="none" stroke="#8F4D12" stroke-width="3" stroke-linecap="round"/>
+  <path d="M76 78 C74 92 78 108 86 118" fill="none" stroke="#8F4D12" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M164 78 C166 92 162 108 154 118" fill="none" stroke="#8F4D12" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Butter highlight -->
+  <ellipse cx="120" cy="70" rx="16" ry="6" fill="#FFD98E" opacity="0.65"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Matcha Latte">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EFF7EA"/>
+      <stop offset="100%" stop-color="#D4E8C6"/>
+    </linearGradient>
+    <linearGradient id="matcha" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4B8B3B"/>
+      <stop offset="55%" stop-color="#7BB661"/>
+      <stop offset="100%" stop-color="#F2F6EC"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="180" rx="16" fill="url(#bg)"/>
+  <ellipse cx="120" cy="154" rx="45" ry="8" fill="#9BBF86" opacity="0.5"/>
+  <rect x="132" y="18" width="7" height="54" rx="3.5" transform="rotate(11 132 18)" fill="#3B6E2E"/>
+  <path d="M83 54 L157 54 L147 148 Q146 154 139 154 L101 154 Q94 154 93 148 Z" fill="#FFFFFF" stroke="#8FB47B" stroke-width="3"/>
+  <path d="M88 66 L152 66 L144 146 Q143 150 138 150 L102 150 Q97 150 96 146 Z" fill="url(#matcha)"/>
+  <!-- Foam & leaf -->
+  <ellipse cx="120" cy="66" rx="32" ry="6" fill="#E8F3DF"/>
+  <path d="M120 69 C112 63 114 55 123 56 C127 61 125 67 120 69 Z" fill="#4B8B3B"/>
+  <rect x="76" y="50" width="88" height="7" rx="3.5" fill="#E9F2E2" stroke="#8FB47B" stroke-width="2"/>
+</svg>

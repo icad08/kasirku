@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Rice Bowl Chicken Teriyaki">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF1E8"/>
+      <stop offset="100%" stop-color="#EBD3BE"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="180" rx="16" fill="url(#bg)"/>
+  <ellipse cx="120" cy="150" rx="52" ry="9" fill="#C9AC93" opacity="0.5"/>
+  <!-- Chopsticks -->
+  <line x1="138" y1="42" x2="196" y2="24" stroke="#6E3B1E" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="142" y1="54" x2="200" y2="40" stroke="#6E3B1E" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Rice mound -->
+  <path d="M62 94 Q120 42 178 94 Z" fill="#FFFDF9" stroke="#E0D3C3" stroke-width="2.5"/>
+  <!-- Teriyaki chicken strips -->
+  <ellipse cx="96" cy="82" rx="18" ry="9" fill="#8C3E18" transform="rotate(-14 96 82)"/>
+  <ellipse cx="122" cy="76" rx="20" ry="10" fill="#763110" transform="rotate(6 122 76)"/>
+  <ellipse cx="146" cy="84" rx="17" ry="9" fill="#8C3E18" transform="rotate(18 146 84)"/>
+  <!-- Sesame seeds & scallion -->
+  <circle cx="94" cy="80" r="1.8" fill="#FBE5B0"/>
+  <circle cx="118" cy="74" r="1.8" fill="#FBE5B0"/>
+  <circle cx="128" cy="78" r="1.8" fill="#FBE5B0"/>
+  <circle cx="144" cy="82" r="1.8" fill="#FBE5B0"/>
+  <circle cx="108" cy="85" r="3" fill="#4C9A46"/>
+  <circle cx="134" cy="86" r="3" fill="#4C9A46"/>
+  <!-- Bowl -->
+  <path d="M56 92 L184 92 C180 130 156 149 120 149 C84 149 60 130 56 92 Z" fill="#2F2622" stroke="#1E1714" stroke-width="3"/>
+  <rect x="64" y="102" width="112" height="6" rx="3" fill="#C9732B"/>
+</svg>

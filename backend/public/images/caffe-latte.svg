@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Caffe Latte">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDF7EE"/>
+      <stop offset="100%" stop-color="#F2DFC6"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="180" rx="16" fill="url(#bg)"/>
+  <!-- Saucer -->
+  <ellipse cx="120" cy="144" rx="66" ry="13" fill="#FFFFFF" stroke="#D8BFA4" stroke-width="3"/>
+  <ellipse cx="120" cy="144" rx="44" ry="7" fill="#EFE1D1"/>
+  <!-- Handle -->
+  <path d="M161 78 C186 78 186 118 158 118" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/>
+  <path d="M161 78 C186 78 186 118 158 118" fill="none" stroke="#D8BFA4" stroke-width="3" stroke-linecap="round"/>
+  <!-- Mug -->
+  <path d="M74 66 L166 66 L157 129 C155 139 144 144 120 144 C96 144 85 139 83 129 Z" fill="#FFFFFF" stroke="#D8BFA4" stroke-width="3"/>
+  <!-- Latte surface -->
+  <ellipse cx="120" cy="66" rx="46" ry="13" fill="#B88052" stroke="#D8BFA4" stroke-width="2.5"/>
+  <!-- Latte art heart -->
+  <path d="M120 73 C106 66 106 58 114 58 C117 58 119 60 120 62 C121 60 123 58 126 58 C134 58 134 66 120 73 Z" fill="#FFF8EE"/>
+  <!-- Steam -->
+  <path d="M104 42 Q99 32 106 23" fill="none" stroke="#C59B72" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M122 39 Q117 28 124 19" fill="none" stroke="#C59B72" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M139 43 Q134 33 141 25" fill="none" stroke="#C59B72" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+</svg>

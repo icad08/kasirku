@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Kopi Susu Gula Aren">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDF4E7"/>
+      <stop offset="100%" stop-color="#F5DFC2"/>
+    </linearGradient>
+    <linearGradient id="milk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6F4326"/>
+      <stop offset="45%" stop-color="#C99A6B"/>
+      <stop offset="80%" stop-color="#F4E3CA"/>
+      <stop offset="100%" stop-color="#7B3F1A"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="180" rx="16" fill="url(#bg)"/>
+  <ellipse cx="120" cy="154" rx="46" ry="9" fill="#D7B793" opacity="0.55"/>
+  <!-- Straw -->
+  <rect x="132" y="18" width="8" height="58" rx="4" transform="rotate(12 132 18)" fill="#5C3317"/>
+  <!-- Cup body -->
+  <path d="M82 54 L158 54 L147 148 Q146 154 139 154 L101 154 Q94 154 93 148 Z" fill="#FFFFFF" stroke="#D2A97E" stroke-width="3"/>
+  <!-- Layered coffee + palm sugar -->
+  <path d="M87 66 L153 66 L144 146 Q143 150 138 150 L102 150 Q97 150 96 146 Z" fill="url(#milk)"/>
+  <!-- Palm sugar swirl -->
+  <path d="M97 132 Q112 122 124 134 T144 130 L143 147 Q142 150 138 150 L102 150 Q98 150 97 146 Z" fill="#6B2F0E" opacity="0.88"/>
+  <!-- Ice cubes -->
+  <rect x="97" y="72" width="18" height="16" rx="4" fill="#FFF7EB" opacity="0.72" transform="rotate(-10 106 80)"/>
+  <rect x="122" y="75" width="18" height="16" rx="4" fill="#FFF7EB" opacity="0.65" transform="rotate(14 131 83)"/>
+  <!-- Lid -->
+  <path d="M77 54 Q120 38 163 54 Z" fill="#FFFDF9" stroke="#C99B6B" stroke-width="2.5"/>
+  <rect x="74" y="51" width="92" height="7" rx="3.5" fill="#F7E7D4" stroke="#C99B6B" stroke-width="2"/>
+</svg>

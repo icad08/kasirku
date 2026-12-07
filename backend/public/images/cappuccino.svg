@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Cappuccino">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF2E8"/>
+      <stop offset="100%" stop-color="#EBD4BA"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="180" rx="16" fill="url(#bg)"/>
+  <ellipse cx="120" cy="146" rx="64" ry="12" fill="#FFFDF9" stroke="#C9A581" stroke-width="3"/>
+  <!-- Handle -->
+  <path d="M159 80 C183 80 183 116 156 116" fill="none" stroke="#6E3F24" stroke-width="10" stroke-linecap="round"/>
+  <!-- Ceramic cup -->
+  <path d="M76 68 L164 68 L155 130 C153 140 142 145 120 145 C98 145 87 140 85 130 Z" fill="#7D4A2B" stroke="#5A321B" stroke-width="3"/>
+  <!-- Rich foam dome -->
+  <path d="M76 68 Q120 42 164 68 Z" fill="#FFF7EB" stroke="#DFC4A6" stroke-width="2.5"/>
+  <ellipse cx="120" cy="68" rx="44" ry="11" fill="#F6E5CF" stroke="#DFC4A6" stroke-width="2"/>
+  <!-- Cocoa dust -->
+  <circle cx="109" cy="62" r="2" fill="#7A4322"/>
+  <circle cx="118" cy="58" r="2.2" fill="#7A4322"/>
+  <circle cx="127" cy="61" r="2" fill="#7A4322"/>
+  <circle cx="115" cy="66" r="1.8" fill="#7A4322"/>
+  <circle cx="124" cy="67" r="1.8" fill="#7A4322"/>
+  <circle cx="133" cy="65" r="1.6" fill="#7A4322"/>
+  <!-- Steam -->
+  <path d="M110 40 Q105 30 112 21" fill="none" stroke="#A6744E" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+  <path d="M130 40 Q125 30 132 21" fill="none" stroke="#A6744E" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+</svg>
